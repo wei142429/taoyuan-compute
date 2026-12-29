@@ -1,0 +1,16 @@
+name: compute
+on: workflow_dispatch
+jobs:
+  compute:
+    runs-on: ubuntu-latest
+    steps:
+      - name: System info
+        run: |
+          echo "=== nproc ==="
+          nproc
+          echo "=== free -h ==="
+          free -h
+          echo "=== df -h ==="
+          df -h
+          echo "=== uname -a ==="
+          uname -a
